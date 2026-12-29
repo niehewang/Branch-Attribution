@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the commit used in your experiments."
+title: "Branch Attribution"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Hewang
+  - family-names: Yuan
+    given-names: Xuemei
+repository-code: "https://github.com/niehewang/Branch-Attribution"
